@@ -1,0 +1,20 @@
+{
+  "presets": [
+    [
+      "@babel/preset-env",
+      {
+        "targets": {
+          "browsers": ["ie >= 11", "chrome >= 49"]
+        }
+      }
+    ]
+  ],
+  "plugins": [
+    [
+      "babel-plugin-polyfill-corejs3",
+      {
+        "method": "usage-pure"
+      }
+    ]
+  ]
+}
